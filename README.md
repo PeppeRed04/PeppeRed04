@@ -8,9 +8,9 @@
 ---
 
 ### 👨‍💻 Chi Sono
-Sono uno studente di **Informatica** presso l'**Università degli Studi di Salerno**[cite: 1]. Ho orientato il mio percorso accademico verso la **Sicurezza Informatica** e il **Machine Learning**[cite: 1], con l'obiettivo futuro di crescere professionalmente in contesti internazionali[cite: 1]. 
+Sono uno studente di **Informatica** presso l'**Università degli Studi di Salerno**. Ho orientato il mio percorso accademico verso la **Sicurezza Informatica** e il **Machine Learning**[cite: 1], con l'obiettivo futuro di crescere professionalmente in contesti internazionali. 
 
-Sono una persona curiosa, determinata e appassionata di tecnologia fin da piccolo[cite: 1]. Oltre allo studio, mi impegno attivamente nella vita studentesca e nel sociale come Rappresentante nel Consiglio Didattico di Informatica[cite: 1] e membro dell'associazione di promozione sociale OIKIA[cite: 1].
+Sono una persona curiosa, determinata e appassionata di tecnologia fin da piccolo[cite: 1]. Oltre allo studio, mi impegno attivamente nella vita studentesca e nel sociale come Rappresentante nel Consiglio Didattico di Informatica[cite: 1] e membro dell'associazione di promozione sociale OIKIA.
 
 ---
 
@@ -50,14 +50,14 @@ Sono una persona curiosa, determinata e appassionata di tecnologia fin da piccol
 
 ### 🚀 Progetti Principali
 
-📂 **[Movie Success Prediction](https://github.com/PeppeRed04/Movie_Success_Prediction)**[cite: 1]
+📂 **[Movie Success Prediction](https://github.com/PeppeRed04/Movie_Success_Prediction)**
 * **Descrizione:** Un Decision Support System sviluppato per il corso di Machine Learning mirato ad automatizzare e ottimizzare la valutazione della profittabilità di un'opera cinematografica prima del rilascio nelle sale[cite: 1].
-* **Il mio ruolo:** Mi sono occupato principalmente del Pre-processing dei dati di produzione[cite: 1].
+* **Il mio ruolo:** Mi sono occupato principalmente del Pre-processing dei dati di produzione.
 * **Tecnologie:** Python, Scikit-Learn, Pandas[cite: 1].
 
-📂 **[Diario Che Ti Ascolta](https://github.com/PeppeRed04/Diario-che-ti-ascolta)**[cite: 1]
+📂 **[Diario Che Ti Ascolta](https://github.com/PeppeRed04/Diario-che-ti-ascolta)**
 * **Descrizione:** Un progetto di UX/UI design incentrato sullo sviluppo di un'app mobile per la scoperta di eventi culturali locali tramite un approccio User-Centered Design[cite: 1].
-* **Il mio ruolo:** User Research e prototipazione (low-fi e hi-fi)[cite: 1].
+* **Il mio ruolo:** User Research e prototipazione (low-fi e hi-fi).
 * **Tecnologie/Tool:** Figma, Excalidraw[cite: 1].
 
 ---
@@ -75,5 +75,5 @@ Cinema 🎬 | Lettura 📚 | Cultura Pop Giapponese ⛩️ | Musica 🎵 | Pales
 ---
 
 <p align="center">
-  <i>"Affronto ogni nuova sfida con curiosità, impegno e attitudine positiva."</i>[cite: 1]
+  <i>"Affronto ogni nuova sfida con curiosità, impegno e attitudine positiva."</i>
 </p>

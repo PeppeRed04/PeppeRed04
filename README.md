@@ -8,9 +8,9 @@
 ---
 
 ### 👨‍💻 Chi Sono
-Sono uno studente di **Informatica** presso l'**Università degli Studi di Salerno**. Ho orientato il mio percorso accademico verso la **Sicurezza Informatica** e il **Machine Learning**[cite: 1], con l'obiettivo futuro di crescere professionalmente in contesti internazionali. 
+Sono uno studente di **Informatica** presso l'**Università degli Studi di Salerno**. Ho orientato il mio percorso accademico verso la **Sicurezza Informatica** e il **Machine Learning**, con l'obiettivo futuro di crescere professionalmente in contesti internazionali. 
 
-Sono una persona curiosa, determinata e appassionata di tecnologia fin da piccolo[cite: 1]. Oltre allo studio, mi impegno attivamente nella vita studentesca e nel sociale come Rappresentante nel Consiglio Didattico di Informatica[cite: 1] e membro dell'associazione di promozione sociale OIKIA.
+Sono una persona curiosa, determinata e appassionata di tecnologia fin da piccolo. Oltre allo studio, mi impegno attivamente nella vita studentesca e nel sociale come Rappresentante nel Consiglio Didattico di Informatica e membro dell'associazione di promozione sociale OIKIA.
 
 ---
 
@@ -51,26 +51,26 @@ Sono una persona curiosa, determinata e appassionata di tecnologia fin da piccol
 ### 🚀 Progetti Principali
 
 📂 **[Movie Success Prediction](https://github.com/PeppeRed04/Movie_Success_Prediction)**
-* **Descrizione:** Un Decision Support System sviluppato per il corso di Machine Learning mirato ad automatizzare e ottimizzare la valutazione della profittabilità di un'opera cinematografica prima del rilascio nelle sale[cite: 1].
+* **Descrizione:** Un Decision Support System sviluppato per il corso di Machine Learning mirato ad automatizzare e ottimizzare la valutazione della profittabilità di un'opera cinematografica prima del rilascio nelle sale.
 * **Il mio ruolo:** Mi sono occupato principalmente del Pre-processing dei dati di produzione.
-* **Tecnologie:** Python, Scikit-Learn, Pandas[cite: 1].
+* **Tecnologie:** Python, Scikit-Learn, Pandas.
 
 📂 **[Diario Che Ti Ascolta](https://github.com/PeppeRed04/Diario-che-ti-ascolta)**
-* **Descrizione:** Un progetto di UX/UI design incentrato sullo sviluppo di un'app mobile per la scoperta di eventi culturali locali tramite un approccio User-Centered Design[cite: 1].
+* **Descrizione:** Un progetto di UX/UI design incentrato sullo sviluppo di un'app mobile per la scoperta di eventi culturali locali tramite un approccio User-Centered Design.
 * **Il mio ruolo:** User Research e prototipazione (low-fi e hi-fi).
-* **Tecnologie/Tool:** Figma, Excalidraw[cite: 1].
+* **Tecnologie/Tool:** Figma, Excalidraw.
 
 ---
 
 ### 📈 Attività & Soft Skill
-* 👥 **Team Work & Empatia:** Sviluppate attraverso la gestione e pianificazione di eventi culturali e ricreativi con l'associazione *OIKIA APS*[cite: 1].
-* 🗣️ **Rappresentanza Studentesca:** Eletto nel Consiglio Didattico di Informatica (da Maggio 2024), dove promuovo il dialogo tra studenti e docenti per migliorare la qualità della didattica[cite: 1].
-* 🛠️ **Supporto Tecnico:** Assistenza tecnica per l'iniziativa nazionale *Coding-Girls 2026*[cite: 1].
+* 👥 **Team Work & Empatia:** Sviluppate attraverso la gestione e pianificazione di eventi culturali e ricreativi con l'associazione *OIKIA APS*.
+* 🗣️ **Rappresentanza Studentesca:** Eletto nel Consiglio Didattico di Informatica (da Maggio 2024), dove promuovo il dialogo tra studenti e docenti per migliorare la qualità della didattica.
+* 🛠️ **Supporto Tecnico:** Assistenza tecnica per l'iniziativa nazionale *Coding-Girls 2026*.
 
 ---
 
 ### 🎨 Hobby e Interessi
-Cinema 🎬 | Lettura 📚 | Cultura Pop Giapponese ⛩️ | Musica 🎵 | Palestra e Sport 🏋️‍♂️ | Settore Videoludico 🎮[cite: 1]
+Cinema 🎬 | Lettura 📚 | Cultura Pop Giapponese ⛩️ | Musica 🎵 | Palestra e Sport 🏋️‍♂️ | Settore Videoludico 🎮
 
 ---
 
